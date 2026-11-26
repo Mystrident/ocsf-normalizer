@@ -1,0 +1,16 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-11-26-10-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string
+1795687209.200000	C12345	192.168.1.10	51520	8.8.8.8	443	tcp	ssl	1.520000	517	4020	SF
+1795687209.300000	C67890	192.168.1.10	51521	8.8.8.8	443	tcp	ssl	0.840000	388	2210	SF
+1795687510.250000	C77777	192.168.1.10	53000	198.51.100.7	22	tcp	ssh	32.100000	4210	3900	SF
+1795688109.200000	C88888	192.168.1.10	51520	8.8.8.8	443	tcp	ssl	0.900000	400	1800	SF
+1795688400.000000	C55555	192.168.1.20	40000	8.8.4.4	53	udp	dns	0.020000	44	120	SF
+1795689020.150000	C22222	192.168.1.10	52000	203.0.113.9	8080	tcp	http	2.300000	900	15000	SF
+1795689600.000000	C00000	192.168.1.10
+#close	2026-11-26-11-00-00

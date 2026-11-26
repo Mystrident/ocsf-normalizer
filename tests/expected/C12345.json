@@ -1,0 +1,45 @@
+{
+  "network_uid": "C12345",
+  "status": "matched",
+  "process_tree": {
+    "process": "explorer.exe",
+    "pid": 500,
+    "guid": "{4f1e0000-0000-0000-0000-000000000500}",
+    "path": "C:\\Windows\\explorer.exe",
+    "cmd_line": "C:\\Windows\\Explorer.EXE",
+    "start_time": "2026-11-26T09:00:00.000Z",
+    "children": [
+      {
+        "process": "cmd.exe",
+        "pid": 900,
+        "guid": "{4f1e0000-0000-0000-0000-000000000900}",
+        "path": "C:\\Windows\\System32\\cmd.exe",
+        "cmd_line": "cmd.exe",
+        "start_time": "2026-11-26T10:00:00.000Z",
+        "children": [
+          {
+            "process": "powershell.exe",
+            "pid": 1234,
+            "guid": "{4f1e0000-0000-0000-0000-000000001234}",
+            "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+            "cmd_line": "powershell.exe -nop -w hidden",
+            "start_time": "2026-11-26T10:00:05.120Z",
+            "network_connection": {
+              "destination": "8.8.8.8:443",
+              "protocol": "tcp",
+              "uid": "C12345",
+              "source": "192.168.1.10:51520",
+              "time": "2026-11-26T10:00:09.200Z"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "correlation": {
+    "status": "matched",
+    "method": "5-tuple + time window",
+    "window_ms": 5000,
+    "delta_ms": 200
+  }
+}
